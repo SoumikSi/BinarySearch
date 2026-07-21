@@ -1,0 +1,14 @@
+D:\Project\DSA\BinarySearch\BinarySearch\obj\Debug\net8.0\BinarySearch.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\DSA\BinarySearch\BinarySearch\obj\Debug\net8.0\BinarySearch.AssemblyInfoInputs.cache
+D:\Project\DSA\BinarySearch\BinarySearch\obj\Debug\net8.0\BinarySearch.AssemblyInfo.cs
+D:\Project\DSA\BinarySearch\BinarySearch\obj\Debug\net8.0\BinarySearch.csproj.CoreCompileInputs.cache
+D:\Project\DSA\BinarySearch\BinarySearch\bin\Debug\net8.0\BinarySearch.exe
+D:\Project\DSA\BinarySearch\BinarySearch\bin\Debug\net8.0\BinarySearch.deps.json
+D:\Project\DSA\BinarySearch\BinarySearch\bin\Debug\net8.0\BinarySearch.runtimeconfig.json
+D:\Project\DSA\BinarySearch\BinarySearch\bin\Debug\net8.0\BinarySearch.dll
+D:\Project\DSA\BinarySearch\BinarySearch\bin\Debug\net8.0\BinarySearch.pdb
+D:\Project\DSA\BinarySearch\BinarySearch\obj\Debug\net8.0\BinarySearch.dll
+D:\Project\DSA\BinarySearch\BinarySearch\obj\Debug\net8.0\refint\BinarySearch.dll
+D:\Project\DSA\BinarySearch\BinarySearch\obj\Debug\net8.0\BinarySearch.pdb
+D:\Project\DSA\BinarySearch\BinarySearch\obj\Debug\net8.0\BinarySearch.genruntimeconfig.cache
+D:\Project\DSA\BinarySearch\BinarySearch\obj\Debug\net8.0\ref\BinarySearch.dll
